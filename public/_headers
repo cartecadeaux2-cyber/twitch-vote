@@ -1,0 +1,3 @@
+/*
+  X-Frame-Options: ALLOWALL
+  Content-Security-Policy: frame-ancestors https://www.twitch.tv https://dashboard.twitch.tv https://*.ext-twitch.tv https://*.twitch.tv;
